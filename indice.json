@@ -1,0 +1,48 @@
+{
+  "formato": "heka-catalogo",
+  "version": 1,
+  "guias": [
+    {
+      "id": "heka-alicia-carroll-es",
+      "titulo": "Alicia en el país de las maravillas",
+      "autor": "Lewis Carroll",
+      "titulosAlternativos": [
+        "Las aventuras de Alicia en el país de las maravillas",
+        "Alice's Adventures in Wonderland",
+        "Alice in Wonderland"
+      ],
+      "clavesOpenLibrary": [
+        "/works/OL138052W"
+      ],
+      "autorGuia": "Heka",
+      "hastaCapitulo": null,
+      "personajes": 22,
+      "lugares": 9,
+      "notas": 30,
+      "archivo": "alicia.json",
+      "tamano": 10743,
+      "sha256": "877e5610ef0658b59c45a688a595420adcec5923aded7a1aff36d17eac230acd"
+    },
+    {
+      "id": "heka-oz-baum-es",
+      "titulo": "El maravilloso mago de Oz",
+      "autor": "L. Frank Baum",
+      "titulosAlternativos": [
+        "El mago de Oz",
+        "The Wonderful Wizard of Oz",
+        "The Wizard of Oz"
+      ],
+      "clavesOpenLibrary": [
+        "/works/OL18417W"
+      ],
+      "autorGuia": "Heka",
+      "hastaCapitulo": null,
+      "personajes": 23,
+      "lugares": 15,
+      "notas": 45,
+      "archivo": "mago_de_oz.json",
+      "tamano": 16244,
+      "sha256": "0eb03c22da3e8f627edafd3586a1d35b5cba5225492b28dd990dc97cdd40fb16"
+    }
+  ]
+}

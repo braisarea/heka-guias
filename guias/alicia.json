@@ -1,0 +1,388 @@
+{
+  "formato": "heka-guia",
+  "version": 1,
+  "id": "heka-alicia-carroll-es",
+  "autor": "Heka",
+  "hastaCapitulo": null,
+  "libro": {
+    "titulo": "Alicia en el país de las maravillas",
+    "autor": "Lewis Carroll",
+    "titulosAlternativos": [
+      "Las aventuras de Alicia en el país de las maravillas",
+      "Alice's Adventures in Wonderland",
+      "Alice in Wonderland"
+    ],
+    "clavesOpenLibrary": ["/works/OL138052W"],
+    "totalCapitulos": 12,
+    "capitulos": [
+      {
+        "numero": 1,
+        "nombre": "Por la madriguera del Conejo"
+      },
+      {
+        "numero": 2,
+        "nombre": "El charco de lágrimas"
+      },
+      {
+        "numero": 3,
+        "nombre": "Una carrera loca y un cuento con cola"
+      },
+      {
+        "numero": 4,
+        "nombre": "El Conejo envía a un pequeño Bill"
+      },
+      {
+        "numero": 5,
+        "nombre": "Consejos de una Oruga"
+      },
+      {
+        "numero": 6,
+        "nombre": "Cerdo y pimienta"
+      },
+      {
+        "numero": 7,
+        "nombre": "Una merienda de locos"
+      },
+      {
+        "numero": 8,
+        "nombre": "El campo de croquet de la Reina"
+      },
+      {
+        "numero": 9,
+        "nombre": "La historia de la Falsa Tortuga"
+      },
+      {
+        "numero": 10,
+        "nombre": "La cuadrilla de las langostas"
+      },
+      {
+        "numero": 11,
+        "nombre": "¿Quién robó las tartas?"
+      },
+      {
+        "numero": 12,
+        "nombre": "El testimonio de Alicia"
+      }
+    ]
+  },
+  "personajes": [
+    {
+      "nombre": "Alicia",
+      "descripcion": "Niña curiosa que sigue a un conejo con reloj y cae por su madriguera.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 1,
+          "texto": "Lo que come y bebe la hace crecer o encoger."
+        },
+        {
+          "capitulo": 2,
+          "texto": "Llora tanto cuando es gigante que forma un charco, y luego cae dentro."
+        },
+        {
+          "capitulo": 5,
+          "texto": "Aprende a controlar su tamaño con los dos lados de una seta."
+        },
+        {
+          "capitulo": 8,
+          "texto": "Consigue entrar por fin en el jardín que vio al principio."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Vuelve a crecer sin querer, en pleno juicio."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Se enfrenta a la Reina y despierta junto a su hermana. Todo era un sueño."
+        }
+      ]
+    },
+    {
+      "nombre": "Conejo Blanco",
+      "descripcion": "Lleva chaleco y reloj de bolsillo, y siempre llega tarde.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 2,
+          "texto": "Le tiene pánico a la Duquesa."
+        },
+        {
+          "capitulo": 4,
+          "texto": "Confunde a Alicia con su criada, Mary Ann."
+        },
+        {
+          "capitulo": 8,
+          "texto": "Pertenece a la corte de los Reyes de Corazones."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Hace de heraldo en el juicio."
+        }
+      ]
+    },
+    {
+      "nombre": "Hermana de Alicia",
+      "descripcion": "Lee un libro sin dibujos junto a Alicia, a la orilla del río.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 12,
+          "texto": "Alicia le cuenta el sueño, y ella se queda imaginándolo."
+        }
+      ]
+    },
+    {
+      "nombre": "Dina",
+      "descripcion": "La gata de Alicia. No está allí, pero Alicia no deja de hablar de ella.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 3,
+          "texto": "Solo con nombrarla, Alicia espanta a todos los pájaros."
+        }
+      ]
+    },
+    {
+      "nombre": "Ratón",
+      "descripcion": "Nada en el charco de lágrimas y se ofende con facilidad.",
+      "capitulo": 2,
+      "revelaciones": [
+        {
+          "capitulo": 3,
+          "texto": "Cuenta su historia, que Alicia imagina con forma de cola."
+        }
+      ]
+    },
+    {
+      "nombre": "Dodo",
+      "descripcion": "Uno de los animales que caen al charco. Habla con palabras complicadas.",
+      "capitulo": 2,
+      "revelaciones": [
+        {
+          "capitulo": 3,
+          "texto": "Propone una carrera sin reglas en la que ganan todos."
+        }
+      ]
+    },
+    {
+      "nombre": "Bill, la Lagartija",
+      "descripcion": "Lo mandan bajar por la chimenea para sacar a Alicia, y ella lo lanza por los aires de una patada.",
+      "capitulo": 4,
+      "revelaciones": [
+        {
+          "capitulo": 11,
+          "texto": "Es uno de los miembros del jurado."
+        }
+      ]
+    },
+    {
+      "nombre": "Cachorro gigante",
+      "descripcion": "Un perrito que solo quiere jugar, pero que resulta enorme para una Alicia diminuta.",
+      "capitulo": 4,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Oruga",
+      "descripcion": "Fuma sentada sobre una seta y hace preguntas difíciles de responder.",
+      "capitulo": 5,
+      "revelaciones": [
+        {
+          "capitulo": 5,
+          "texto": "Revela que un lado de la seta hace crecer y el otro, encoger."
+        }
+      ]
+    },
+    {
+      "nombre": "Paloma",
+      "descripcion": "Ve el cuello larguísimo de Alicia y la toma por una serpiente que busca sus huevos.",
+      "capitulo": 5,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Duquesa",
+      "descripcion": "Vive entre pimienta y gritos, y trata fatal a su bebé.",
+      "capitulo": 6,
+      "revelaciones": [
+        {
+          "capitulo": 8,
+          "texto": "Está en prisión por haber dado una bofetada a la Reina."
+        },
+        {
+          "capitulo": 9,
+          "texto": "De buen humor es muy cariñosa, y encuentra una moraleja para todo."
+        }
+      ]
+    },
+    {
+      "nombre": "Cocinera de la Duquesa",
+      "descripcion": "Echa pimienta a todo y lanza cacharros a quien tenga cerca.",
+      "capitulo": 6,
+      "revelaciones": [
+        {
+          "capitulo": 11,
+          "texto": "La llaman a declarar y se niega."
+        }
+      ]
+    },
+    {
+      "nombre": "Bebé de la Duquesa",
+      "descripcion": "Llora sin parar y tiene una cara muy rara.",
+      "capitulo": 6,
+      "revelaciones": [
+        {
+          "capitulo": 6,
+          "texto": "Se convierte en un cerdito en brazos de Alicia."
+        }
+      ]
+    },
+    {
+      "nombre": "Gato de Cheshire",
+      "descripcion": "Siempre sonríe y puede desaparecer poco a poco. Dice que allí todos están locos.",
+      "capitulo": 6,
+      "revelaciones": [
+        {
+          "capitulo": 8,
+          "texto": "Aparece solo su cabeza, y nadie sabe cómo decapitar algo que no tiene cuerpo."
+        }
+      ]
+    },
+    {
+      "nombre": "Sombrerero",
+      "descripcion": "Toma el té sin parar y plantea adivinanzas que no tienen respuesta.",
+      "capitulo": 7,
+      "revelaciones": [
+        {
+          "capitulo": 7,
+          "texto": "Se enfadó con el Tiempo, y por eso para él siempre son las seis: la hora del té."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Es el primer testigo del juicio y está aterrorizado."
+        }
+      ]
+    },
+    {
+      "nombre": "Liebre de Marzo",
+      "descripcion": "Anfitriona de la merienda, tan loca como el Sombrerero.",
+      "capitulo": 7,
+      "revelaciones": [
+        {
+          "capitulo": 11,
+          "texto": "Asiste al juicio y lo niega todo."
+        }
+      ]
+    },
+    {
+      "nombre": "Lirón",
+      "descripcion": "Se duerme en mitad de las conversaciones y los demás lo usan de cojín.",
+      "capitulo": 7,
+      "revelaciones": [
+        {
+          "capitulo": 11,
+          "texto": "Lo echan de la sala del juicio."
+        }
+      ]
+    },
+    {
+      "nombre": "Reina de Corazones",
+      "descripcion": "Resuelve cualquier problema mandando cortar cabezas.",
+      "capitulo": 8,
+      "revelaciones": [
+        {
+          "capitulo": 9,
+          "texto": "Según el Grifo, en realidad nunca se ejecuta a nadie."
+        }
+      ]
+    },
+    {
+      "nombre": "Rey de Corazones",
+      "descripcion": "Más tranquilo que la Reina, aunque no se atreve a llevarle la contraria.",
+      "capitulo": 8,
+      "revelaciones": [
+        {
+          "capitulo": 9,
+          "texto": "Perdona en voz baja a todos los condenados."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Hace de juez, con la corona encima de la peluca."
+        }
+      ]
+    },
+    {
+      "nombre": "Jota de Corazones",
+      "descripcion": "Lleva la corona del Rey sobre un cojín.",
+      "capitulo": 8,
+      "revelaciones": [
+        {
+          "capitulo": 11,
+          "texto": "Lo acusan de haber robado las tartas de la Reina."
+        }
+      ]
+    },
+    {
+      "nombre": "Grifo",
+      "descripcion": "Dormía al sol hasta que la Reina le ordena acompañar a Alicia.",
+      "capitulo": 9,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Falsa Tortuga",
+      "descripcion": "Suspira y llora mientras recuerda su colegio en el fondo del mar.",
+      "capitulo": 9,
+      "revelaciones": [
+        {
+          "capitulo": 10,
+          "texto": "Enseña a Alicia a bailar la cuadrilla de las langostas."
+        }
+      ]
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Orilla del río",
+      "descripcion": "Donde Alicia se aburre junto a su hermana.",
+      "capitulo": 1
+    },
+    {
+      "nombre": "Sala de las puertas",
+      "descripcion": "Sala larga con todas las puertas cerradas, una mesa de cristal y una llavecita de oro.",
+      "capitulo": 1
+    },
+    {
+      "nombre": "Jardín de la puerta pequeña",
+      "descripcion": "El jardín más bonito que Alicia ha visto, tras una puerta por la que no cabe.",
+      "capitulo": 1
+    },
+    {
+      "nombre": "Charco de lágrimas",
+      "descripcion": "Formado por el llanto de Alicia cuando era gigante.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "Casa del Conejo Blanco",
+      "descripcion": "Pequeña y ordenada, hasta que Alicia crece dentro.",
+      "capitulo": 4
+    },
+    {
+      "nombre": "Casa de la Duquesa",
+      "descripcion": "Llena de humo, pimienta y platos que vuelan.",
+      "capitulo": 6
+    },
+    {
+      "nombre": "Mesa de la merienda",
+      "descripcion": "Mesa larguísima bajo un árbol, delante de la casa de la Liebre de Marzo.",
+      "capitulo": 7
+    },
+    {
+      "nombre": "Campo de croquet",
+      "descripcion": "Las bolas son erizos, los mazos son flamencos y los arcos, soldados doblados.",
+      "capitulo": 8
+    },
+    {
+      "nombre": "Sala del juicio",
+      "descripcion": "Presidida por los Reyes, con un jurado de animales y una bandeja de tartas en el centro.",
+      "capitulo": 11
+    }
+  ]
+}

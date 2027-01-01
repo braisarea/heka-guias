@@ -1,0 +1,527 @@
+{
+  "formato": "heka-guia",
+  "version": 1,
+  "id": "heka-oz-baum-es",
+  "autor": "Heka",
+  "hastaCapitulo": null,
+  "libro": {
+    "titulo": "El maravilloso mago de Oz",
+    "autor": "L. Frank Baum",
+    "titulosAlternativos": [
+      "El mago de Oz",
+      "The Wonderful Wizard of Oz",
+      "The Wizard of Oz"
+    ],
+    "clavesOpenLibrary": ["/works/OL18417W"],
+    "totalCapitulos": 24,
+    "capitulos": [
+      {
+        "numero": 1,
+        "nombre": "El ciclón"
+      },
+      {
+        "numero": 2,
+        "nombre": "El consejo con los munchkins"
+      },
+      {
+        "numero": 3,
+        "nombre": "Dorothy salva al Espantapájaros"
+      },
+      {
+        "numero": 4,
+        "nombre": "El camino por el bosque"
+      },
+      {
+        "numero": 5,
+        "nombre": "El rescate del Leñador de Hojalata"
+      },
+      {
+        "numero": 6,
+        "nombre": "El León Cobarde"
+      },
+      {
+        "numero": 7,
+        "nombre": "El viaje hacia el Gran Oz"
+      },
+      {
+        "numero": 8,
+        "nombre": "El campo de amapolas mortales"
+      },
+      {
+        "numero": 9,
+        "nombre": "La Reina de los ratones de campo"
+      },
+      {
+        "numero": 10,
+        "nombre": "El Guardián de las Puertas"
+      },
+      {
+        "numero": 11,
+        "nombre": "La maravillosa ciudad de Oz"
+      },
+      {
+        "numero": 12,
+        "nombre": "En busca de la Bruja Mala"
+      },
+      {
+        "numero": 13,
+        "nombre": "El rescate"
+      },
+      {
+        "numero": 14,
+        "nombre": "Los monos alados"
+      },
+      {
+        "numero": 15,
+        "nombre": "El descubrimiento de Oz, el Terrible"
+      },
+      {
+        "numero": 16,
+        "nombre": "Las artes mágicas del gran farsante"
+      },
+      {
+        "numero": 17,
+        "nombre": "Cómo despegó el globo"
+      },
+      {
+        "numero": 18,
+        "nombre": "Rumbo al sur"
+      },
+      {
+        "numero": 19,
+        "nombre": "El ataque de los árboles luchadores"
+      },
+      {
+        "numero": 20,
+        "nombre": "El delicado país de porcelana"
+      },
+      {
+        "numero": 21,
+        "nombre": "El León se convierte en rey de los animales"
+      },
+      {
+        "numero": 22,
+        "nombre": "El país de los quadlings"
+      },
+      {
+        "numero": 23,
+        "nombre": "Glinda concede el deseo de Dorothy"
+      },
+      {
+        "numero": 24,
+        "nombre": "De nuevo en casa"
+      }
+    ]
+  },
+  "personajes": [
+    {
+      "nombre": "Dorothy",
+      "descripcion": "Niña huérfana que vive en una granja de Kansas con sus tíos y su perro. Un ciclón se lleva la casa con ella dentro.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 2,
+          "texto": "Su casa ha caído sobre la Bruja Mala del Este. Los munchkins la toman por una hechicera y se queda con los zapatos de plata de la bruja."
+        },
+        {
+          "capitulo": 2,
+          "texto": "La Bruja Buena del Norte le da un beso en la frente que le deja una marca brillante."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Oz le pone una condición para devolverla a Kansas: acabar con la Bruja Mala del Oeste."
+        },
+        {
+          "capitulo": 12,
+          "texto": "La marca de la frente la protege de verdad: los monos alados no se atreven a hacerle daño."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Derrota a la Bruja Mala del Oeste sin querer, al tirarle un cubo de agua."
+        },
+        {
+          "capitulo": 17,
+          "texto": "Se queda en tierra cuando el globo de Oz despega sin ella."
+        },
+        {
+          "capitulo": 23,
+          "texto": "Podía haber vuelto a casa desde el primer día: los zapatos de plata la llevan a cualquier parte."
+        },
+        {
+          "capitulo": 24,
+          "texto": "Ya está en Kansas, en brazos de la tía Em."
+        }
+      ]
+    },
+    {
+      "nombre": "Totó",
+      "descripcion": "El perrito negro de Dorothy, su gran alegría en la granja.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 15,
+          "texto": "Tira un biombo sin querer y deja al descubierto el secreto de Oz."
+        },
+        {
+          "capitulo": 17,
+          "texto": "Echa a correr detrás de un gatito. Por ir a buscarlo, Dorothy no llega a tiempo al globo."
+        }
+      ]
+    },
+    {
+      "nombre": "Tía Em",
+      "descripcion": "Tía de Dorothy. La vida dura en la pradera le ha quitado la risa.",
+      "capitulo": 1,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Tío Henry",
+      "descripcion": "Tío de Dorothy, un granjero serio que trabaja de sol a sol.",
+      "capitulo": 1,
+      "revelaciones": [
+        {
+          "capitulo": 23,
+          "texto": "Ha construido una casa nueva para sustituir la que se llevó el ciclón."
+        }
+      ]
+    },
+    {
+      "nombre": "Bruja Mala del Este",
+      "descripcion": "Tenía esclavizados a los munchkins. La casa de Dorothy le ha caído encima.",
+      "capitulo": 2,
+      "revelaciones": [
+        {
+          "capitulo": 5,
+          "texto": "Ella hechizó el hacha del Leñador, y por eso él acabó siendo de hojalata."
+        }
+      ]
+    },
+    {
+      "nombre": "Bruja Buena del Norte",
+      "descripcion": "Anciana amable, amiga de los munchkins. Aconseja a Dorothy que pida ayuda al mago de Oz.",
+      "capitulo": 2,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Mago de Oz",
+      "descripcion": "Gobierna la Ciudad Esmeralda. Dicen que es más poderoso que todas las brujas juntas.",
+      "capitulo": 2,
+      "revelaciones": [
+        {
+          "capitulo": 10,
+          "texto": "Casi nadie ha visto su cara, ni siquiera en su propia ciudad."
+        },
+        {
+          "capitulo": 11,
+          "texto": "Recibe a cada visitante con una forma distinta: una cabeza enorme, una dama, una bestia y una bola de fuego."
+        },
+        {
+          "capitulo": 15,
+          "texto": "No es mago. Es un hombre corriente de Omaha, ventrílocuo y aeronauta, que llegó en globo y lleva años engañando a todos."
+        },
+        {
+          "capitulo": 15,
+          "texto": "La ciudad no es tan verde como parece: el truco está en las gafas que obliga a llevar."
+        },
+        {
+          "capitulo": 16,
+          "texto": "Da a los tres amigos un cerebro, un corazón y valor que no tienen nada de mágicos, pero a ellos les funcionan."
+        },
+        {
+          "capitulo": 17,
+          "texto": "Se marcha en su globo y nadie en Oz vuelve a verlo."
+        }
+      ]
+    },
+    {
+      "nombre": "Bruja Mala del Oeste",
+      "descripcion": "Domina el país de los winkies. Dicen que esclaviza a quien pasa por allí.",
+      "capitulo": 2,
+      "revelaciones": [
+        {
+          "capitulo": 12,
+          "texto": "Tiene un solo ojo, que ve a lo lejos como un telescopio, y teme al agua y a la oscuridad."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Usa su último deseo del gorro de oro para enviar a los monos alados contra Dorothy y sus amigos."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Se derrite cuando Dorothy la moja."
+        }
+      ]
+    },
+    {
+      "nombre": "Boq",
+      "descripcion": "Uno de los munchkins más ricos. Celebra el fin de la bruja y da cena y cama a Dorothy.",
+      "capitulo": 3,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Espantapájaros",
+      "descripcion": "Está relleno de paja. Dorothy lo baja de su poste y él la acompaña para pedirle un cerebro a Oz.",
+      "capitulo": 3,
+      "revelaciones": [
+        {
+          "capitulo": 3,
+          "texto": "Solo le da miedo una cosa: una cerilla encendida."
+        },
+        {
+          "capitulo": 4,
+          "texto": "Un granjero lo fabricó hace muy poco, y casi no sabe nada del mundo."
+        },
+        {
+          "capitulo": 7,
+          "texto": "Es quien suele tener las mejores ideas del grupo, aunque diga que no tiene cerebro."
+        },
+        {
+          "capitulo": 16,
+          "texto": "Oz le llena la cabeza de salvado, alfileres y agujas, y él se siente sabio."
+        },
+        {
+          "capitulo": 17,
+          "texto": "Oz lo deja al mando de la Ciudad Esmeralda."
+        },
+        {
+          "capitulo": 23,
+          "texto": "Volverá a la Ciudad Esmeralda para seguir gobernándola."
+        }
+      ]
+    },
+    {
+      "nombre": "Leñador de Hojalata",
+      "descripcion": "Llevaba más de un año oxidado en el bosque. Quiere pedirle un corazón a Oz.",
+      "capitulo": 5,
+      "revelaciones": [
+        {
+          "capitulo": 5,
+          "texto": "Fue un hombre de carne y hueso. Un hacha hechizada lo fue hiriendo y un hojalatero sustituyó cada parte de su cuerpo."
+        },
+        {
+          "capitulo": 5,
+          "texto": "Iba a casarse con una joven munchkin. Al perder el corazón, dejó de sentir amor por ella."
+        },
+        {
+          "capitulo": 6,
+          "texto": "Llora por haber pisado un escarabajo, y las lágrimas le oxidan la mandíbula."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Los monos alados lo dejan caer sobre unas rocas."
+        },
+        {
+          "capitulo": 13,
+          "texto": "Los winkies lo reparan y le toman tanto cariño que le piden que se quede a gobernarlos."
+        },
+        {
+          "capitulo": 16,
+          "texto": "Recibe un corazón de seda relleno de serrín."
+        },
+        {
+          "capitulo": 23,
+          "texto": "Volverá al oeste para gobernar a los winkies."
+        }
+      ]
+    },
+    {
+      "nombre": "León Cobarde",
+      "descripcion": "Ruge para que nadie note que tiene miedo. Quiere pedirle valor a Oz.",
+      "capitulo": 6,
+      "revelaciones": [
+        {
+          "capitulo": 7,
+          "texto": "Salta un barranco con sus amigos a la espalda, aunque está muerto de miedo."
+        },
+        {
+          "capitulo": 12,
+          "texto": "Prisionero de la bruja, se niega a tirar de su carro aunque lo deje sin comer."
+        },
+        {
+          "capitulo": 16,
+          "texto": "Oz le da a beber un líquido y le dice que es valor."
+        },
+        {
+          "capitulo": 21,
+          "texto": "Mata a la araña gigante que aterrorizaba un bosque, y los animales lo aceptan como rey."
+        }
+      ]
+    },
+    {
+      "nombre": "Kalidahs",
+      "descripcion": "Bestias con cuerpo de oso y cabeza de tigre. Hasta el León les tiene pánico.",
+      "capitulo": 7,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Cigüeña",
+      "descripcion": "Rescata al Espantapájaros cuando se queda agarrado a una pértiga en mitad del río.",
+      "capitulo": 8,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Reina de los ratones de campo",
+      "descripcion": "El Leñador la salva de un gato montés. En agradecimiento, sus ratones sacan al León del campo de amapolas.",
+      "capitulo": 9,
+      "revelaciones": [
+        {
+          "capitulo": 14,
+          "texto": "Explica a Dorothy que el gorro de oro sirve para llamar a los monos alados."
+        }
+      ]
+    },
+    {
+      "nombre": "Guardián de las Puertas",
+      "descripcion": "Hombrecillo verde que custodia la entrada de la Ciudad Esmeralda y pone gafas a todo el que entra.",
+      "capitulo": 10,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Soldado de la barba verde",
+      "descripcion": "Vigila el palacio de Oz y lleva sus mensajes a los visitantes.",
+      "capitulo": 11,
+      "revelaciones": [
+        {
+          "capitulo": 18,
+          "texto": "Es quien aconseja a Dorothy que busque a Glinda."
+        }
+      ]
+    },
+    {
+      "nombre": "Monos alados",
+      "descripcion": "Obedecen tres órdenes de quien tenga el gorro de oro.",
+      "capitulo": 12,
+      "revelaciones": [
+        {
+          "capitulo": 14,
+          "texto": "Eran libres, hasta que una broma a un novio les costó quedar atados al gorro. Fue el castigo de la princesa Gayelette."
+        },
+        {
+          "capitulo": 18,
+          "texto": "No pueden llevar a Dorothy a Kansas, porque no salen de su país."
+        },
+        {
+          "capitulo": 23,
+          "texto": "Glinda usará sus tres deseos para ayudar a los amigos y después les devolverá el gorro. Serán libres."
+        }
+      ]
+    },
+    {
+      "nombre": "Winkies",
+      "descripcion": "Pueblo del oeste, esclavizado por la Bruja Mala.",
+      "capitulo": 12,
+      "revelaciones": [
+        {
+          "capitulo": 13,
+          "texto": "Celebran su libertad en su tierra, donde manda el color amarillo, y ayudan a rescatar al Espantapájaros y al Leñador."
+        }
+      ]
+    },
+    {
+      "nombre": "Glinda",
+      "descripcion": "Bruja Buena del Sur, la más poderosa de todas. Quizá sepa cómo cruzar el desierto.",
+      "capitulo": 18,
+      "revelaciones": [
+        {
+          "capitulo": 23,
+          "texto": "Conoce el secreto de los zapatos de plata y se lo cuenta a Dorothy."
+        }
+      ]
+    },
+    {
+      "nombre": "Princesa de porcelana",
+      "descripcion": "Vive en un país donde todos son de porcelana. No quiere salir de allí: fuera se quedaría rígida.",
+      "capitulo": 20,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Araña gigante",
+      "descripcion": "Monstruo grande como un elefante que devora a los animales de un bosque del sur.",
+      "capitulo": 21,
+      "revelaciones": []
+    },
+    {
+      "nombre": "Cabezas de Martillo",
+      "descripcion": "No tienen brazos. Golpean con la cabeza, que sale disparada gracias a su cuello, y no dejan cruzar su colina.",
+      "capitulo": 22,
+      "revelaciones": []
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Kansas",
+      "descripcion": "Pradera gris y sin árboles donde está la granja de los tíos de Dorothy.",
+      "capitulo": 1
+    },
+    {
+      "nombre": "País de los munchkins",
+      "descripcion": "Región del este de Oz, verde y fértil. Su color favorito es el azul.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "Camino de baldosas amarillas",
+      "descripcion": "Lleva hasta la Ciudad Esmeralda.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "Ciudad Esmeralda",
+      "descripcion": "Está en el centro del país y es el hogar del mago de Oz.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "Gran desierto",
+      "descripcion": "Rodea todo el país de Oz. Nadie puede cruzarlo a pie.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "País de los winkies",
+      "descripcion": "Región del oeste, bajo el poder de la Bruja Mala del Oeste.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "País de los quadlings",
+      "descripcion": "Región del sur de Oz.",
+      "capitulo": 2
+    },
+    {
+      "nombre": "Campo de amapolas",
+      "descripcion": "Su aroma duerme a quien lo respira, y quien no sale de allí no despierta.",
+      "capitulo": 8
+    },
+    {
+      "nombre": "Palacio de Oz",
+      "descripcion": "En el corazón de la Ciudad Esmeralda. Oz recibe en el salón del trono, de uno en uno.",
+      "capitulo": 11
+    },
+    {
+      "nombre": "Castillo de la Bruja del Oeste",
+      "descripcion": "Allí la bruja tiene prisioneros a Dorothy, Totó y el León.",
+      "capitulo": 12
+    },
+    {
+      "nombre": "Bosque de los árboles luchadores",
+      "descripcion": "Sus árboles agarran con las ramas a quien intenta pasar.",
+      "capitulo": 19
+    },
+    {
+      "nombre": "País de porcelana",
+      "descripcion": "Rodeado por un muro blanco. Casas, animales y personas son de porcelana y se rompen con facilidad.",
+      "capitulo": 20
+    },
+    {
+      "nombre": "Bosque de los animales",
+      "descripcion": "Bosque antiguo cuyos animales viven aterrorizados por un monstruo.",
+      "capitulo": 21
+    },
+    {
+      "nombre": "Colina de los Cabezas de Martillo",
+      "descripcion": "Cierra el paso hacia el país de los quadlings.",
+      "capitulo": 22
+    },
+    {
+      "nombre": "Castillo de Glinda",
+      "descripcion": "Hogar de la Bruja Buena del Sur, guardado por muchachas soldado de uniforme rojo.",
+      "capitulo": 22
+    }
+  ]
+}
